@@ -1,21 +1,19 @@
 import 'package:flutter/material.dart';
-import 'theme/app_theme.dart';
-import 'screens/login_screen.dart';
+import 'weatherscreen.dart';
 
 void main() {
-  runApp(const StudentPortalApp());
+  runApp(const WeatherApp());
 }
 
-class StudentPortalApp extends StatelessWidget {
-  const StudentPortalApp({super.key});
+class WeatherApp extends StatelessWidget {
+  const WeatherApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Student Portal',
-      theme: AppTheme.lightTheme,
-      home: const LoginScreen(),
+      title: 'Weather App',
+      home: const WeatherScreen(),
     );
   }
 }
